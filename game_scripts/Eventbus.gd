@@ -1,4 +1,4 @@
 extends Node
 
-func _ready() -> void:
-	pass
+signal time_changed(time_scale: float)
+signal player_died
